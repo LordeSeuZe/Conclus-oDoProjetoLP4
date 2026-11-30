@@ -1,4 +1,4 @@
-
+import cors from "cors";
 import "dotenv/config"
 import express from "express"
 import bcrypt from "bcryptjs"
@@ -7,6 +7,7 @@ import { prisma } from "./lib/prisma"
 import { authMiddleware, AuthRequest } from "./middlewares/auth"
 
 const app = express()
+app.use(cors());
 app.use(express.json());
 
 //teste
